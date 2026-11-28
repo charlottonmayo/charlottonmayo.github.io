@@ -5,7 +5,7 @@ collection: talks
 type: "Talk"
 permalink: /talks/upcoming/2027-01-15-Edinburgh
 venue: "Actuarial and Financial Mathematics Seminar (AFM)"
-date: 2027-01-24
+date: 2027-01-15
 # end_date : 2027-01-29
 location: "Heriot-Watt University, Edinburgh"
 # article_url: "/publication/2024-12-01-VAE"
