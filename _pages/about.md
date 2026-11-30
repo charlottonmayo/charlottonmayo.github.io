@@ -6,16 +6,15 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I'm a belgo-luxembourgeoise actuarial researcher currently doing a postdoc at [UQÀM](https://math.UQÀM.ca/) in Montréal, where I spend my days somewhere between mathematics, (preferably bayesian) statistics, machine learning, and (fair) insurance pricing.
+I am a postdoctoral researcher in the Département de mathématiques at [UQÀM](https://math.UQÀM.ca/) in Montréal, working with [Arthur Charpentier](https://freakonometrics.github.io/).
 
-I recently (August 2026) completed my PhD at [UCLouvain](https://uclouvain.be/en/research-institutes/lidam/isba) in Belgium under the supervision of Prof. [Donatien Hainaut](https://sites.google.com/view/donatienhainaut/home). You can find my PhD thesis titled *Non-life insurance analytics* [here](https://research.dial.uclouvain.be/entities/publication/2d7c3c28-4938-4d22-af0e-9ebf353af9a2).
-I am now happily continuing down the research rabbit hole on the other side of the Atlantic with Prof. [Arthur Charpentier](https://freakonometrics.github.io/) (UQÀM).
+I completed my PhD at [UCLouvain](https://uclouvain.be/en/research-institutes/lidam/isba) in Belgium under the supervision of [Donatien Hainaut](https://sites.google.com/view/donatienhainaut/home) in August 2026. You can find my PhD thesis titled *Non-life insurance analytics* [here](https://research.dial.uclouvain.be/entities/publication/2d7c3c28-4938-4d22-af0e-9ebf353af9a2).
 
-My research focuses on using modern statistical and machine learning methods to tackle problems in insurance pricing, with a particular interest in bayesian modeling, fairness, interpretability, uncertainty, and synthetic data.
+My research focuses on using modern statistical and machine learning methods to tackle problems in insurance pricing, with a particular interest in bayesian modeling, fairness, interpretability, and uncertainty.
 
-When I'm not doing research, I'm usually looking for an excuse to go hiking (or to talk about hiking). And, as a Belgian abroad, I feel it is my civic duty to mention Belgian beer somewhere on this page. I affectionately call my last PhD research project the Pesh Mel' Bush model. The name may or may not make considerably more sense after a sufficiently long explanation (or presentation).
+When I'm not doing research, I'm usually looking for an excuse to go hiking. And, as a Belgian abroad, I feel it is my civic duty to mention Belgian beer somewhere on this page. I affectionately call my last PhD research project the Pesh Mel' Bush model. The name may or may not make considerably more sense after a sufficiently long explanation (or presentation).
 
-So, welcome to my little corner of the internet! Here you can find my research, publications, talks, teaching activities, and forthcoming projects.
+Here you can find my research, publications, talks, teaching activities, and forthcoming projects.
 
 <div class="latest-section">
 
