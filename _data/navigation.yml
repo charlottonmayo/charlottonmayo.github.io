@@ -14,8 +14,8 @@ main:
   - title: "Education"
     url: /education/
 
-  - title: "Academic Experiences"
-    url: /academic-experience/
+  # - title: "Academic Experiences"
+    # url: /academic-experience/
 
   - title: "Publications" 
     url: /publications/
