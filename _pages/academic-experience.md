@@ -1,5 +1,5 @@
 ---
-title: "Academic Experience"
+title: "Academic Background"
 permalink: /academic-experience/
 author_profile: true
 ---
@@ -99,14 +99,14 @@ author_profile: true
     non-life insurance · Bayesian modelling · machine learning · fairness · uncertainty
   </div>
 
-  <p class="education-preview">
+  <!-- <p class="education-preview">
     PhD research at ISBA (UCLouvain) in actuarial science under the supervision of
     <a href="https://sites.google.com/view/donatienhainaut/home">
   <strong>Prof. Donatien Hainaut</strong></a>, focusing on statistical and
     machine learning methods for non-life insurance. My PhD research was funded through the Excellence of Science (EoS) programme, a joint research funding initiative of the F.R.S.-FNRS (Fédération Wallonie-Bruxelles) and the FWO (Flanders Research Foundation). Thesis committee: Michel Denuit (UCLouvain), Olivier Caelen (UCLouvain), Katrien Antonio (KU Leuven), and Marie-Pier Côté (Université Laval).
 
-  </p>
-
+  </p> -->
+<!-- 
   <details>
     <summary>
       <span class="talk-more-label">Show more</span>
@@ -164,7 +164,7 @@ author_profile: true
       </ul>
 
     </div>
-  </details>
+  </details> -->
 
 </div>
 
