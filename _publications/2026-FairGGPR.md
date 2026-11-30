@@ -9,7 +9,7 @@ category: revision
 permalink: /publication/2026-FairGGPR
 
 layout: publication
-excerpt: "This article develops a Bayesian non-parametric regression framework for insurance pricing that incorporates several fairness interventions within a single predictive model."
+# excerpt: "This article develops a Bayesian non-parametric regression framework for insurance pricing that incorporates several fairness interventions within a single predictive model."
 
 date: 2026-04-01
 
@@ -35,7 +35,6 @@ codeurl: "https://github.com/..."
 talkurl: "/talks/FairGGPR/"
 # pdfurl: "/files/FairGGPR.pdf"
 
-
-# This article develops a multi-criteria fair Generalized Gaussian Process Regression framework for insurance pricing, allowing multiple notions of fairness to be incorporated into a single Bayesian non-parametric model.
-
 ---
+<!-- 
+This article develops a multi-criteria fair Generalized Gaussian Process Regression framework for insurance pricing, allowing multiple notions of fairness to be incorporated into a single Bayesian non-parametric model. -->
