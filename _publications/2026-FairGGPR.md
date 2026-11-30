@@ -36,5 +36,4 @@ talkurl: "/talks/FairGGPR/"
 # pdfurl: "/files/FairGGPR.pdf"
 
 ---
-<!-- 
-This article develops a multi-criteria fair Generalized Gaussian Process Regression framework for insurance pricing, allowing multiple notions of fairness to be incorporated into a single Bayesian non-parametric model. -->
+<!-- This article develops a multi-criteria fair Generalized Gaussian Process Regression framework for insurance pricing, allowing multiple notions of fairness to be incorporated into a single Bayesian non-parametric model. -->
