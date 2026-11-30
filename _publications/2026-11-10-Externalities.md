@@ -46,5 +46,6 @@ bibtex: |
 keywords: "Submitted"
 
 pdfurl: "https://arxiv.org/pdf/2611.14717"
+
+# This paper investigates how fairness interventions targeting one sensitive attribute can unintentionally exacerbate disparities associated with other, potentially unobserved, attributes. It develops a Wasserstein-based framework to characterize and quantify these cross-attribute externalities.
 ---
-<!-- This paper investigates how fairness interventions targeting one sensitive attribute can unintentionally exacerbate disparities associated with other, potentially unobserved, attributes. It develops a Wasserstein-based framework to characterize and quantify these cross-attribute externalities. -->
